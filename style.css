@@ -1,0 +1,24 @@
+nav{
+    display: flex;
+    padding: 16px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav .menu{
+    display: flex;
+    gap: 1rem;
+    list-style: none;
+    justify-content: space-between;
+}
+
+nav .a{
+    text-decoration: none;
+    justify-content: space-between;
+    font-size: 16px;
+    color: rgb(0, 255, 42);
+}
+
+nav .logo{
+    color: chocolate;
+}
