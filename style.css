@@ -1,8 +1,12 @@
+body{
+    background-color: #eee0d3;
+}
 nav{
     display: flex;
     padding: 16px;
     align-items: center;
     justify-content: space-between;
+   
 }
 
 nav .menu{
@@ -10,15 +14,23 @@ nav .menu{
     gap: 1rem;
     list-style: none;
     justify-content: space-between;
+  
 }
 
-nav .a{
+nav a{
     text-decoration: none;
     justify-content: space-between;
     font-size: 16px;
-    color: rgb(0, 255, 42);
+    color: chocolate;
 }
 
 nav .logo{
     color: chocolate;
+    font-size: 20px;
+}
+
+.login_box{
+ background-color: #e8b485;
+ flex: display ;
+
 }
