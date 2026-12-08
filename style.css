@@ -1,5 +1,6 @@
 body{
     background-color: #eee0d3;
+     min-height:100vh;
 }
 nav{
     display: flex;
@@ -22,7 +23,9 @@ nav a{
     justify-content: space-between;
     font-size: 16px;
     color: chocolate;
+    transition:0.3s;
 }
+.menu li a:hover,
 
 nav .logo{
     color: chocolate;
@@ -32,5 +35,15 @@ nav .logo{
 .login_box{
  background-color: #e8b485;
  flex: display ;
+ text-align: center;
+ border-radius: 16px;
+ margin: auto;
+ width: 380px;
+ height: 400px;
 
+}
+
+.login_box h2{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 30px;
 }
